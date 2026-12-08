@@ -8,12 +8,11 @@ cin>> t;
 
 while(t--){
    
-vector<int>arr(3);
+int a,b,c;
+cin>>a>>b>>c;
+ 
+vector <int> arr= {a,b,c};
 
-    for(int i=0; i<3; i++){
-        cin>>arr[i];
-    }
-    
     sort(arr.begin() , arr.end());
 
     cout<<arr[1]<<'\n';
